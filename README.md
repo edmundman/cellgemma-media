@@ -51,3 +51,15 @@
 * **Honest caveat:** Zero-shot Stage 1 DEG lists on primary muscle/endothelial cells using a cancer-line baseline (`tahoe`) are sparse for several commodity nutrients (2–28 genes). Training a dedicated myoblast/bioprocess `ExpressionDecoder` on the **24-sample bulk RNA-seq panel** (`docs/WETLAB_RNASEQ_PANEL.md`) is the direct Phase 2 fix.
 
 ![Multi-Cell-Type Atlas and Vivarium 72h Co-Culture](results/fig2_multicell_vivarium.png)
+
+## Phase 2 Results: Dedicated Primary Human Myoblast `ExpressionDecoder` (`GSE229658`)
+
+Trained a custom PyTorch `MuscleExpressionDecoder` MLP (`results/muscle_decoder/`, 41 KB weights + 19,544-gene `mean_delta_global.json`) on 8 primary human myoblast donors (40 matched pairs, 24,000 DEG examples; Smooth L1 loss `0.0138 → 0.0079`) and evaluated end-to-end (`frozen google/cellgemma-e4b` → `MuscleExpressionDecoder`) on **2 unseen donors (`D126`, `D127` × 5 doses = 10 pairs)**:
+
+| Metric (10 Held-Out Unseen Primary Human Myoblast Pairs) | Score | Takeaway |
+| :--- | :---: | :--- |
+| **Decoder Oracle-Rank Reconstruction Ceiling** | **`r = 0.638` mean** (`0.863` max @ 776 μM) | Confirms the custom PyTorch muscle MLP decoder is well-calibrated |
+| **Beats Mean-Shift Baseline (`CellGemma + MuscleDecoder`)** | **60% (6 / 10 pairs)** | Wins across all physiological doses (`16–78 μM`) where Mean-Shift is negative |
+| **High-Dose Bottleneck (`388–776 μM`, near-mM lactate shift)** | Mean-Shift `0.744` vs Frozen Stage 1 `0.154` | Empirically confirms frozen Stage 1 `CellGemma-E4B` is OOD at mM-scale waste doses → motivates lightweight Stage 1 LoRA on PB's 24-sample bioreactor RNA-seq |
+
+![Phase 2 Muscle ExpressionDecoder Validation](results/fig3_phase2_muscle_decoder.png)

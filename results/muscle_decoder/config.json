@@ -1,0 +1,7 @@
+{
+  "input_dim": 12,
+  "hidden_dims": [
+    128,
+    64
+  ]
+}
