@@ -21,14 +21,33 @@
 
 ---
 
-## Week 1 Visual Summary
+## Week 1 Results: Top Low-Cost Media Candidates (`MuSC_Myoblast`, 44 Runs)
+
+| Rank | Condition | Bulk Scale Cost | FGF2 Sim | IGF1 Sim | Prolif / MAPK | Apop / ER Stress | Composite Score | Notable Top Upregulated Genes |
+| :-: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
+| *Ref* | `FGF2` / `IGF1` (Recombinant) | ~$50,000/g | `1.000` / `0.000` | `0.000` / `1.000` | — | — | `1.500` | Gold-standard targets |
+| **1** | **`Taurine @ 30 μM`** | **`$0.008/g`** | `0.000` | `+0.004` | **`+0.111`** | **`-0.071`** | **`+0.340`** | **`CCND1`** (Cyclin D1), `GPC3`, `CLSPN` |
+| **2** | **`SB431542 @ 10 μM`** | `$10.00/g` | **`+0.044`** | **`+0.177`** | `0.000` | `0.000` | **`+0.332`** | `CCNB1IP1`, `GRTP1`, `EFNB1` (`CCND1` @ 30 μM) |
+| **3** | **`Beta-Hydroxybutyrate @ 0.3 μM`** | **`$0.05/g`** | `0.000` | **`+0.207`** | `0.000` | `0.000` | **`+0.310`** | `CTSK`, `SLC13A3` (`+0.182` IGF1 sim @ 1 μM) |
+| **4** | **`SB431542 + BHB`** *(Top Combo)* | `$10.05/g` | `0.000` | `+0.100` | `0.000` | `0.000` | **`+0.150`** | `CCNB1IP1`, `GRTP1` |
+| **5** | **`Quercetin @ 10 μM`** | **`$0.04/g`** | `+0.049` | `+0.041` | `0.000` | `0.000` | **`+0.136`** | `GFER`, `LIPE` |
+| **6** | **`Berberine @ 3 μM`** | **`$0.08/g`** | `0.000` | `0.000` | `+0.043` | `0.000` | **`+0.129`** | `EGR1`, `COL16A1` |
+| *Ctrl* | **`DAMP_TNF`** *(Debris Stress)* | — | `0.000` | `0.000` | **`-0.124`** | `-0.003` | **`-0.371`** | `B2M`, `CD74`, `HLA-DQA1` *(ranked dead last)* |
 
 ![Week 1 Media Pareto Frontier](results/fig1_media_pareto_frontier.png)
 
-## Workstream C: Multi-Cell-Type Muscle Atlas & 72h Vivarium Co-Culture
+## Workstream C Results: Multi-Cell-Type Muscle Atlas & 72h Vivarium Co-Culture (28 Runs)
 
-* Screened 7 key perturbations (`IGF1`, `FGF2`, `TGFB1`, `TNF`, `Taurine@30uM`, `SB431542@10uM`, `Beta_Hydroxybutyrate@1uM`) across 4 primary human skeletal muscle cell types (`MuSC_Myoblast`, `Myofiber_Myotube`, `Fibroblast_FAP`, `Endothelial`) — **28 runs** (`src/week2_multicell_vivarium.py`).
-* **Textbook fibroblast biology validated:** `TGFB1` triggered `+0.075` fibrosis in `Fibroblast_FAP`, `TNF` suppressed proliferation (`-0.076`), and **`Taurine @ 30 μM`** (`$0.008/g` bulk food-grade) induced **`+0.036` paracrine growth-factor secretome output** in muscle fibroblasts (`+375` upregulated DEGs).
-* Coupled real CellGemma cell-type outputs into `CoCultureVivariumEngine` for 72-hour discrete-time co-culture simulations (`tests/test_media_pipeline.py`: `4/4` passing).
+| Cell Type | Perturbation | DEGs (+ / -) | Key Biological Readout |
+| :--- | :--- | :---: | :--- |
+| **`Fibroblast_FAP`** | **`Taurine @ 30 μM`** | `+375 / -7` | **Paracrine GF secretome `+0.036`** — upregulated **`PDGFA`** & `SPP1` |
+| **`Fibroblast_FAP`** | **`TGFB1`** *(Fibrosis ctrl)* | `+192 / -192` | **Fibrosis `+0.075`**, proliferation `-0.015` (textbook fibrotic switch) |
+| **`Fibroblast_FAP`** | **`TNF`** *(DAMP ctrl)* | `+192 / -192` | **Proliferation `-0.076`**, **fibrosis/DAMP `+0.152`** (`CXCL5`, `MMP1`, `MMP9`, `PTGS2`) |
+| **`Fibroblast_FAP`** | **`SB431542 @ 10 μM`** | `+5 / -114` | **Zero fibrotic activation**, apoptosis/ER stress `-0.021` |
+| **`Fibroblast_FAP`** | **`BHB @ 1 μM`** | `+192 / -192` | **Reduced fibrosis/DAMP `-0.021`** |
+| **`Myofiber_Myotube`** | **`IGF1`** | `+341 / -43` | Upregulated **`AREG`** (paracrine EGF-family ligand), angiogenesis `+0.020` |
+| **`MuSC_Myoblast`** | **`TNF`** *(DAMP ctrl)* | `+226 / -158` | **Proliferation `-0.099`**, inflammatory MHC/interferon (`B2M`, `IFI6`, `HLA-A/B`) |
+
+* **Honest caveat:** Zero-shot Stage 1 DEG lists on primary muscle/endothelial cells using a cancer-line baseline (`tahoe`) are sparse for several commodity nutrients (2–28 genes). Training a dedicated myoblast/bioprocess `ExpressionDecoder` on the **24-sample bulk RNA-seq panel** (`docs/WETLAB_RNASEQ_PANEL.md`) is the direct Phase 2 fix.
 
 ![Multi-Cell-Type Atlas and Vivarium 72h Co-Culture](results/fig2_multicell_vivarium.png)
