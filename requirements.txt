@@ -1,0 +1,12 @@
+torch>=2.2.0
+transformers>=5.0.0
+accelerate
+safetensors
+huggingface_hub
+numpy
+pandas
+scipy
+anndata
+scanpy
+matplotlib
+pytest

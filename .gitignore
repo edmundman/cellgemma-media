@@ -1,0 +1,12 @@
+# Environments & caches
+.venv/
+cache/
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local helper & scratch
+run.sh
+results/*.jsonl
+results/*.html
