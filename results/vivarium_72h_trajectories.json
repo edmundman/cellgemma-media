@@ -1,0 +1,692 @@
+{
+  "DAMP_Debris_Control": [
+    {
+      "time_hours": 0.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0553
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": -0.0648,
+          "fibrosis_index": 0.0185
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9473,
+          "hypertrophy_index": -0.0459,
+          "fibrosis_index": 0.0862
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.6
+        },
+        "lactate_mM": 3.46,
+        "ammonium_mM": 0.49
+      }
+    },
+    {
+      "time_hours": 12.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.1105
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": -0.1296,
+          "fibrosis_index": 0.0371
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.8946,
+          "hypertrophy_index": -0.0917,
+          "fibrosis_index": 0.1724
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.45
+        },
+        "lactate_mM": 6.89,
+        "ammonium_mM": 0.98
+      }
+    },
+    {
+      "time_hours": 24.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.1658
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": -0.1944,
+          "fibrosis_index": 0.0556
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.8419,
+          "hypertrophy_index": -0.1376,
+          "fibrosis_index": 0.2586
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.3375
+        },
+        "lactate_mM": 10.28,
+        "ammonium_mM": 1.47
+      }
+    },
+    {
+      "time_hours": 36.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.221
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": -0.2592,
+          "fibrosis_index": 0.0742
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.7892,
+          "hypertrophy_index": -0.1834,
+          "fibrosis_index": 0.3448
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.2531
+        },
+        "lactate_mM": 13.63,
+        "ammonium_mM": 1.95
+      }
+    },
+    {
+      "time_hours": 48.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.2763
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": -0.324,
+          "fibrosis_index": 0.0927
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.7366,
+          "hypertrophy_index": -0.2293,
+          "fibrosis_index": 0.431
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.1898
+        },
+        "lactate_mM": 16.95,
+        "ammonium_mM": 2.42
+      }
+    },
+    {
+      "time_hours": 60.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.9859,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.3316
+        },
+        "MuSC_Myoblast": {
+          "viability": 0.9859,
+          "hypertrophy_index": -0.3887,
+          "fibrosis_index": 0.1112
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.6698,
+          "hypertrophy_index": -0.2751,
+          "fibrosis_index": 0.5172
+        },
+        "Endothelial": {
+          "viability": 0.9859,
+          "hypertrophy_index": 0.0,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.1424
+        },
+        "lactate_mM": 20.18,
+        "ammonium_mM": 2.88
+      }
+    }
+  ],
+  "Recombinant_FGF2_IGF1": [
+    {
+      "time_hours": 0.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.9568,
+          "hypertrophy_index": -0.0421,
+          "fibrosis_index": 0.0225
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.035,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.035,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.035,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.75,
+          "IGF1": 0.75,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 3.43,
+        "ammonium_mM": 0.49
+      }
+    },
+    {
+      "time_hours": 12.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.9137,
+          "hypertrophy_index": -0.0842,
+          "fibrosis_index": 0.045
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.07,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.07,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.07,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.5625,
+          "IGF1": 0.5625,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 6.8,
+        "ammonium_mM": 0.97
+      }
+    },
+    {
+      "time_hours": 24.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.8705,
+          "hypertrophy_index": -0.1263,
+          "fibrosis_index": 0.0675
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.105,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.105,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.105,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.4219,
+          "IGF1": 0.4219,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 10.09,
+        "ammonium_mM": 1.44
+      }
+    },
+    {
+      "time_hours": 36.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.8274,
+          "hypertrophy_index": -0.1683,
+          "fibrosis_index": 0.09
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.14,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.14,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.14,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.3164,
+          "IGF1": 0.3164,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 13.32,
+        "ammonium_mM": 1.9
+      }
+    },
+    {
+      "time_hours": 48.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.7842,
+          "hypertrophy_index": -0.2104,
+          "fibrosis_index": 0.1125
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.175,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.175,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.175,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.2373,
+          "IGF1": 0.2373,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 16.48,
+        "ammonium_mM": 2.35
+      }
+    },
+    {
+      "time_hours": 60.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.7298,
+          "hypertrophy_index": -0.2525,
+          "fibrosis_index": 0.135
+        },
+        "MuSC_Myoblast": {
+          "viability": 0.9888,
+          "hypertrophy_index": 0.21,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9888,
+          "hypertrophy_index": 0.21,
+          "fibrosis_index": 0.0
+        },
+        "Endothelial": {
+          "viability": 0.9888,
+          "hypertrophy_index": 0.21,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.178,
+          "IGF1": 0.178,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 19.53,
+        "ammonium_mM": 2.79
+      }
+    }
+  ],
+  "LowCost_Taurine_SB_BHB": [
+    {
+      "time_hours": 0.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.969,
+          "hypertrophy_index": 0.0022,
+          "fibrosis_index": 0.0059
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.022,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9925,
+          "hypertrophy_index": 0.0196,
+          "fibrosis_index": -0.0157
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.022,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 3.45,
+        "ammonium_mM": 0.49
+      }
+    },
+    {
+      "time_hours": 12.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.938,
+          "hypertrophy_index": 0.0044,
+          "fibrosis_index": 0.0118
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.044,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9851,
+          "hypertrophy_index": 0.0392,
+          "fibrosis_index": -0.0314
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.044,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 6.84,
+        "ammonium_mM": 0.98
+      }
+    },
+    {
+      "time_hours": 24.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.907,
+          "hypertrophy_index": 0.0066,
+          "fibrosis_index": 0.0176
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.066,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9776,
+          "hypertrophy_index": 0.0589,
+          "fibrosis_index": -0.0471
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.066,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 10.18,
+        "ammonium_mM": 1.45
+      }
+    },
+    {
+      "time_hours": 36.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.876,
+          "hypertrophy_index": 0.0088,
+          "fibrosis_index": 0.0235
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.088,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9702,
+          "hypertrophy_index": 0.0785,
+          "fibrosis_index": -0.0627
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.088,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 13.46,
+        "ammonium_mM": 1.92
+      }
+    },
+    {
+      "time_hours": 48.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.845,
+          "hypertrophy_index": 0.011,
+          "fibrosis_index": 0.0294
+        },
+        "MuSC_Myoblast": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.11,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9627,
+          "hypertrophy_index": 0.0981,
+          "fibrosis_index": -0.0784
+        },
+        "Endothelial": {
+          "viability": 1.0,
+          "hypertrophy_index": 0.11,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 16.69,
+        "ammonium_mM": 2.38
+      }
+    },
+    {
+      "time_hours": 60.0,
+      "populations": {
+        "Myofiber_Myotube": {
+          "viability": 0.8014,
+          "hypertrophy_index": 0.0132,
+          "fibrosis_index": 0.0353
+        },
+        "MuSC_Myoblast": {
+          "viability": 0.9875,
+          "hypertrophy_index": 0.132,
+          "fibrosis_index": 0.0
+        },
+        "Fibroblast_FAP": {
+          "viability": 0.9428,
+          "hypertrophy_index": 0.1177,
+          "fibrosis_index": -0.0941
+        },
+        "Endothelial": {
+          "viability": 0.9875,
+          "hypertrophy_index": 0.132,
+          "fibrosis_index": 0.0
+        }
+      },
+      "media": {
+        "ligands": {
+          "FGF2": 0.0,
+          "IGF1": 0.0,
+          "HGF": 0.0,
+          "VEGFA": 0.0,
+          "TGFB1": 0.0,
+          "IL6": 0.0,
+          "TNF": 0.0
+        },
+        "lactate_mM": 19.82,
+        "ammonium_mM": 2.83
+      }
+    }
+  ]
+}

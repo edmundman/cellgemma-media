@@ -24,3 +24,11 @@
 ## Week 1 Visual Summary
 
 ![Week 1 Media Pareto Frontier](results/fig1_media_pareto_frontier.png)
+
+## Workstream C: Multi-Cell-Type Muscle Atlas & 72h Vivarium Co-Culture
+
+* Screened 7 key perturbations (`IGF1`, `FGF2`, `TGFB1`, `TNF`, `Taurine@30uM`, `SB431542@10uM`, `Beta_Hydroxybutyrate@1uM`) across 4 primary human skeletal muscle cell types (`MuSC_Myoblast`, `Myofiber_Myotube`, `Fibroblast_FAP`, `Endothelial`) — **28 runs** (`src/week2_multicell_vivarium.py`).
+* **Textbook fibroblast biology validated:** `TGFB1` triggered `+0.075` fibrosis in `Fibroblast_FAP`, `TNF` suppressed proliferation (`-0.076`), and **`Taurine @ 30 μM`** (`$0.008/g` bulk food-grade) induced **`+0.036` paracrine growth-factor secretome output** in muscle fibroblasts (`+375` upregulated DEGs).
+* Coupled real CellGemma cell-type outputs into `CoCultureVivariumEngine` for 72-hour discrete-time co-culture simulations (`tests/test_media_pipeline.py`: `4/4` passing).
+
+![Multi-Cell-Type Atlas and Vivarium 72h Co-Culture](results/fig2_multicell_vivarium.png)
