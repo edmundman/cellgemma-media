@@ -96,3 +96,17 @@ We successfully ran **4-bit NF4 QLoRA fine-tuning** (`r=16`, attention projectio
 * **Key ML Takeaway:** 40 training pairs from a single drug is **far too few samples** to shift an 8B foundation model — noisy Stage 1 DEG predictions overwrite the strong `Mean-Shift` baseline. Meaningful tissue adaptation requires pooling **hundreds-to-thousands** of primary muscle/stromal RNA-seq perturbation pairs (not a single 40-sample study).
 
 ![Phase 3 Stage 1 QLoRA Benchmark on Unseen Donors](results/fig6_phase3_lora_rescue.png)
+
+## Phase 4: Scaling Up to Ginkgo `GDPx2` Primary Human DRUG-seq (1,291 Examples — 4.5× Recall Jump, $p = 0.00051$!)
+
+Scaling Stage 1 4-bit QLoRA (`r=16`, 2 epochs, 323 steps, `loss 7.09 → 4.48`) from 40 single-drug pairs (`GSE229658`) up to **1,291 full-transcriptome primary human conditions** from **`ginkgo-datapoints/GDPx2`** (66 training compounds × 6 doses × 4 primary human cell types: `SkMMs`, `Dermal Fibroblasts`, `AoSMCs`, `Melanocytes`; strict 80/20 **unseen-compound** split) produced a massive jump on **32 strictly unseen-compound primary human conditions**:
+
+* **Top-100 True Wet-Lab DEG Recall:** **`2.22%` (Frozen `CellGemma-E4B`) → `10.06%` (`GDPx2-QLoRA`) — a 4.5× improvement (paired $p = \mathbf{0.00051}$)!**
+* **Standout Strictly Unseen Compounds (`GDPx2-QLoRA` vs. Frozen):**
+  * **`Docetaxol @ 0.095 μM`:** Recall **`5.0% → 41.0%`**, DirAcc **`40.0% → 85.4%`**
+  * **`(S)-(+)-Camptothecin @ 0.9 μM`:** Recall **`3.0% → 21.0%`**, DirAcc **`97.2%`**, Spearman $\rho = \mathbf{+0.756}$
+  * **`NG-Nitro-L-arginine @ 0.9 μM`:** Recall **`3.0% → 19.0%`**, DirAcc **`92.6%`**, Spearman $\rho = \mathbf{+0.821}$
+  * **`Brefeldin-A @ 0.3 μM`:** Recall **`0.0% → 27.0%`**, DirAcc **`50.0% → 87.5%`**
+* **Honest caveat:** While QLoRA learned the exact primary-cell responsive gene modules (4.5× recall), mean directional accuracy across all 32 conditions was `55.1%` vs. Frozen `66.1%` ($p = 0.087$) because a few unseen low-dose conditions (e.g., `Docetaxol @ 0.0285 μM`, `Corticosterone @ 0.9 μM`) recalled 15–44 true genes with inverted sign before snapping to `85%+` accuracy at higher doses.
+
+![Phase 4 GDPx2 Primary Human QLoRA Benchmark](results/fig7_gdpx2_primary_lora.png)

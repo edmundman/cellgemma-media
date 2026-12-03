@@ -1,0 +1,33 @@
+cell_line,compound,conc_uM,true_n_sig,frozen_n_pred,frozen_dir_acc,frozen_rho,frozen_sig_recall,lora_n_pred,lora_dir_acc,lora_rho,lora_sig_recall
+human_dermal_fibroblast,(S)-(+)-Camptothecin,0.3,100,160,90.0,0.297,2.0,160,61.5,0.1192,6.0
+human_dermal_fibroblast,(S)-(+)-Camptothecin,0.9,100,160,90.0,-0.1515,3.0,160,97.2,0.7561,21.0
+human_dermal_fibroblast,(S)-(+)-Camptothecin,3.0,100,160,75.0,0.1667,1.0,160,75.0,0.4068,3.0
+human_dermal_fibroblast,Brefeldin-A,0.0285,100,160,50.0,0.0,0.0,6,50.0,0.0,0.0
+human_dermal_fibroblast,Brefeldin-A,0.095,100,160,66.7,0.0,0.0,160,93.8,0.1641,4.0
+human_dermal_fibroblast,Brefeldin-A,0.3,100,11,50.0,0.0,0.0,160,87.5,-0.1018,27.0
+human_dermal_fibroblast,Brefeldin-A,0.9,100,160,50.0,0.0,0.0,160,62.9,0.209,10.0
+human_dermal_fibroblast,Brefeldin-A,3.0,100,160,25.0,0.0,0.0,160,46.4,-0.1931,7.0
+human_dermal_fibroblast,Cevipabulin fumarate,0.3,100,15,50.0,0.0,1.0,160,65.8,0.202,17.0
+human_dermal_fibroblast,Cevipabulin fumarate,0.9,100,160,83.3,0.5844,4.0,9,50.0,0.0,0.0
+human_dermal_fibroblast,Cevipabulin fumarate,3.0,100,160,95.0,0.2625,11.0,8,0.0,-1.0,3.0
+human_dermal_fibroblast,Corticosterone,0.9,100,160,50.0,0.6957,0.0,160,2.9,-0.6594,15.0
+human_dermal_fibroblast,Corticosterone,3.0,100,160,40.0,0.1,2.0,160,26.9,-0.3032,3.0
+human_dermal_fibroblast,Cycloheximide,0.0095,100,160,80.0,0.3,0.0,160,20.8,-0.5595,11.0
+human_dermal_fibroblast,Cycloheximide,0.0285,100,160,25.0,0.0,1.0,160,0.0,-0.1675,4.0
+human_dermal_fibroblast,Cycloheximide,0.095,100,160,50.0,0.0,0.0,160,100.0,0.0,0.0
+human_dermal_fibroblast,Cycloheximide,0.3,100,160,50.0,0.0,1.0,160,75.0,0.0,0.0
+human_dermal_fibroblast,Cycloheximide,0.9,100,160,100.0,0.2381,0.0,160,42.9,0.4364,0.0
+human_dermal_fibroblast,Cycloheximide,3.0,100,160,50.0,0.0,0.0,160,36.0,-0.2064,6.0
+human_dermal_fibroblast,Docetaxol,0.0285,100,160,70.0,0.2917,5.0,160,6.1,-0.0008,44.0
+human_dermal_fibroblast,Docetaxol,0.095,100,160,40.0,-0.2929,5.0,160,85.4,0.2545,41.0
+human_dermal_fibroblast,Docetaxol,0.3,100,160,57.9,-0.2105,5.0,5,50.0,0.0,0.0
+human_dermal_fibroblast,Docetaxol,0.9,100,160,50.0,-0.1888,0.0,160,35.3,-0.1867,7.0
+human_dermal_fibroblast,Docetaxol,3.0,100,160,55.6,-0.3,3.0,160,81.0,-0.5172,6.0
+human_dermal_fibroblast,Gemcitabine hydrochloride,0.9,100,160,90.5,0.1078,3.0,160,48.6,-0.3272,29.0
+human_dermal_fibroblast,NG-Nitro-L-arginine,0.9,100,160,70.8,0.0409,3.0,160,92.6,0.821,19.0
+human_dermal_fibroblast,NG-Nitro-L-arginine,3.0,100,160,75.0,-0.2294,4.0,160,61.5,0.2837,6.0
+human_dermal_fibroblast,Ouabain,0.095,100,160,100.0,0.8,1.0,160,92.6,0.1338,11.0
+human_dermal_fibroblast,Ouabain,0.3,100,160,93.3,0.9143,2.0,160,33.3,0.0,0.0
+human_dermal_fibroblast,Ouabain,0.9,100,160,100.0,0.5174,9.0,160,81.1,0.2969,18.0
+human_dermal_fibroblast,Ouabain,3.0,100,160,91.7,0.3007,5.0,6,50.0,0.0,0.0
+human_dermal_fibroblast,Quinidine,0.9,100,36,50.0,0.0,0.0,160,50.0,0.3374,4.0
