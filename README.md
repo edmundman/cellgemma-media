@@ -63,3 +63,17 @@ Trained a custom PyTorch `MuscleExpressionDecoder` MLP (`results/muscle_decoder/
 | **High-Dose Bottleneck (`388–776 μM`, near-mM lactate shift)** | Mean-Shift `0.744` vs Frozen Stage 1 `0.154` | Empirically confirms frozen Stage 1 `CellGemma-E4B` is OOD at mM-scale waste doses → motivates lightweight Stage 1 LoRA on PB's 24-sample bioreactor RNA-seq |
 
 ![Phase 2 Muscle ExpressionDecoder Validation](results/fig3_phase2_muscle_decoder.png)
+
+## Overnight Exhaustive 12×12 Pairwise Matrix (132 Combos) & Replicated Dose Ladders (186 Runs)
+
+* **Top `MuSC_Myoblast` Pairwise Combos (out of all $\binom{12}{2} = 66$ pairs):**
+  1. **`Spermidine + Berberine`** (`$0.48/g` bulk): `+0.260` score (`+377` DEGs; positive across `Auto/Para GF +0.012`, `Prolif +0.035`, `Myogenesis +0.018`, `0.0` DAMP/Apoptosis).
+  2. **`Taurine + Dexamethasone`** (`$0.81/g` bulk): `+0.231` score (`sim_igf1 = +0.135`).
+  3. **`Nicotinamide + Berberine`** (`$0.092/g` bulk food-grade): `+0.209` score (`Auto/Para GF +0.039`, `Prolif +0.067`).
+  4. **`Spermidine + Taurine`** (`$0.41/g` bulk food-grade): `sim_igf1 = +0.109`, upregulated `FGFBP2` & skeletal muscle `TNNC2`.
+* **Top `Fibroblast_FAP` Anti-Fibrotic / Paracrine Combos (out of all 66 pairs):**
+  1. **`Berberine + SB431542`** (`fibrosis_ecm = -0.027`)
+  2. **`Spermidine + SB431542`** (`fibrosis_ecm = -0.019`)
+  3. **`Ascorbic_Acid + Beta_Hydroxybutyrate`** (`$0.055/g` bulk food-grade; `Auto/Para GF = +0.012`, `fibrosis_ecm = -0.021`).
+
+![Overnight 12x12 Pairwise Media Matrix and Replicated Dose Ladders](results/fig4_overnight_allpairs_heatmap.png)
