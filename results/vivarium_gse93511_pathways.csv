@@ -1,0 +1,6 @@
+pathway,n_genes,true_wetlab_shift,vivarium_rank_shift,same_direction
+Angiogenesis / Sprouting,11,0.0112,0.0,False
+Basement Membrane / ECM,10,0.3838,0.0,False
+ECM Remodeling / Proteases,8,-0.1504,0.0,False
+Pericyte Stabilization,8,0.6398,0.0,False
+Cell Cycle / Proliferation,8,-0.042,0.0,False

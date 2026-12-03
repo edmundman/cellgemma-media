@@ -77,3 +77,13 @@ Trained a custom PyTorch `MuscleExpressionDecoder` MLP (`results/muscle_decoder/
   3. **`Ascorbic_Acid + Beta_Hydroxybutyrate`** (`$0.055/g` bulk food-grade; `Auto/Para GF = +0.012`, `fibrosis_ecm = -0.021`).
 
 ![Overnight 12x12 Pairwise Media Matrix and Replicated Dose Ladders](results/fig4_overnight_allpairs_heatmap.png)
+
+## Blind Wet-Lab Co-Culture Validation (`GSE93511` — Honest Negative Result!)
+
+Following collaborator feedback to benchmark `CellGemma + Vivarium` against **established non-immune 3D organ-on-a-chip co-culture RNA-seq**, we ran a strictly blind validation on **`GSE93511`** (3D 50% PEG hydrogel human `CD31+` Endothelial + Primary Vascular Pericyte monocultures vs. co-cultures, Days 1–3; verified `PECAM1`/`PDGFRB` lineage purity, `w_EC = 0.58 → 0.50 → 0.49`):
+
+* **True wet-lab 3D co-culture crosstalk (`Observed_CoCulture - Additive_Null`, Day 3):** Strong, textbook vascular maturation — **Pericyte Stabilization (`+0.640`)**, **Basement Membrane/ECM (`+0.384`)**, and **ECM Protease suppression (`-0.150`)**.
+* **Zero-shot `CellGemma-E4B + Vivarium` (top 3 monoculture-expressed paracrine ligands, zero-shift baseline):** Scored **at/below chance** (`41.4%`, `46.5%`, `37.9%` DEG directional accuracy across Days 1–3; indistinguishable from an irrelevant `IFNG/IL4/IL10` control at `43.5%–49.5%`, with `0.0` overlap on the 5 vascular maturation pathways).
+* **Takeaway:** Zero-shot soluble-ligand CellGemma (trained on 2D cancer lines & suspended PBMCs) **cannot** yet predict 3D juxtacrine/ECM-driven co-culture crosstalk out of the box. `validate_vivarium_gse93511_v2.py` now serves as our objective held-out benchmark for evaluating Stage 1 LoRA & tissue-specific fine-tuning on real organ-on-a-chip RNA-seq.
+
+![Blind Wet-Lab Co-Culture Validation on GSE93511](results/fig5_vivarium_coculture_validation.png)
