@@ -87,3 +87,12 @@ Following collaborator feedback to benchmark `CellGemma + Vivarium` against **es
 * **Takeaway:** Zero-shot soluble-ligand CellGemma (trained on 2D cancer lines & suspended PBMCs) **cannot** yet predict 3D juxtacrine/ECM-driven co-culture crosstalk out of the box. `validate_vivarium_gse93511_v2.py` now serves as our objective held-out benchmark for evaluating Stage 1 LoRA & tissue-specific fine-tuning on real organ-on-a-chip RNA-seq.
 
 ![Blind Wet-Lab Co-Culture Validation on GSE93511](results/fig5_vivarium_coculture_validation.png)
+
+## Phase 3: Stage 1 4-Bit QLoRA Fine-Tuning of `google/cellgemma-e4b` on `GSE229658`
+
+We successfully ran **4-bit NF4 QLoRA fine-tuning** (`r=16`, attention projections) of 8B/282K-vocab `google/cellgemma-e4b` on a single RTX 3090 (24 GB) by bypassing PEFT's FP32 embedding upcast and applying `logits_to_keep=t_len+1` (~4.3 GB VRAM savings), training strictly on the 8 training donors of `GSE229658` (40 pairs, 4 epochs) and testing blind on unseen donors `D126` & `D127`:
+
+* **High-dose bioreactor stress (`388–776 μM`):** QLoRA edged up over Frozen Stage 1 (`r = 0.059` vs `0.046`, winning 3/4 high-dose pairs, e.g., `D126 @ 388 μM`: `0.059 → 0.131`), **but both remained far below the simple `Mean-Shift` baseline (`r = 0.386`)**.
+* **Key ML Takeaway:** 40 training pairs from a single drug is **far too few samples** to shift an 8B foundation model — noisy Stage 1 DEG predictions overwrite the strong `Mean-Shift` baseline. Meaningful tissue adaptation requires pooling **hundreds-to-thousands** of primary muscle/stromal RNA-seq perturbation pairs (not a single 40-sample study).
+
+![Phase 3 Stage 1 QLoRA Benchmark on Unseen Donors](results/fig6_phase3_lora_rescue.png)

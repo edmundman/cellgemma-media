@@ -1,0 +1,11 @@
+donor,dose_uM,n_degs_lora,r_mean_shift,r_frozen_cg,r_lora_cg,lora_beats_frozen,lora_beats_mean_shift
+D126,16.0,256,-0.0355,0.0358,-0.0291,False,True
+D126,39.0,256,0.1436,0.056,0.0524,False,False
+D126,78.0,256,-0.0545,0.0138,0.0502,True,True
+D126,388.0,255,0.3854,0.0592,0.1308,True,False
+D126,776.0,255,0.7436,0.1537,0.0588,False,False
+D127,16.0,255,-0.254,-0.0224,-0.0148,True,True
+D127,39.0,16,0.0122,0.0903,0.0376,False,True
+D127,78.0,23,-0.1848,-0.044,-0.1127,False,True
+D127,388.0,61,-0.0023,0.0029,0.0343,True,True
+D127,776.0,255,0.4175,-0.0314,0.0136,True,False
