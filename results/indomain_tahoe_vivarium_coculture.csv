@@ -1,0 +1,6 @@
+condition,rep_top50_jaccard,lfc_l2_norm,mapk_lfc,emt_tgfb_lfc,prolif_lfc,apoptosis_lfc
+TP53_KD + Parental_Secretome,0.27,1.863,-0.0098,-0.0245,0.0024,0.0316
+TP53_KD + TGFB1+HGF_Paracrine,0.143,1.615,-0.0098,-0.0342,0.0008,0.0091
+TP53_KD + Trametinib_Alone,0.55,2.077,-0.0098,-0.009,0.0008,0.0048
+TP53_KD + Tram + Parental_Sec,0.462,2.029,-0.0094,-0.009,0.0011,0.0186
+TP53_KD + Tram + TGFB1+HGF,0.416,1.95,-0.0115,-0.009,-0.0019,0.0277
